@@ -6,7 +6,7 @@ This created a repository with what appears to be the basics. Unfortunately, I h
 
 - used `npm` to install the `netcdfjs`:
 ```shell
-$ npm install netcdfjd
+$ npm install netcdfjs
 ```
 
 - rebuild the Jupyter lab:
