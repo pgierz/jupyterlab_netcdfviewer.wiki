@@ -20,5 +20,5 @@ $ jupyer lab build
 This is as far as I've gotten so far. Next, I want to see if I can get the example of `netcdfjs` to work. Just build a simple website and have it print some data about a netcdf file.
 
 ***
-Tuesday, March 20, 2018
+Tuesday, March 20, 2018  
 I fixed the `JSON` vs `NetCDF` in the `index.js`, now I need to rebuild to see if anything else changes. Nothing really does, since all that the rename did was rename a couple of classes. I think I might need to ask for a hint as to where to start...
